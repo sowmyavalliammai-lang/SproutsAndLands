@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprouts and Lands — Cozy Pixel-Art Adventure | Mosslight Studio</title>
+  <meta name="description" content="Official website for Sprouts and Lands by Mosslight Studio. A cozy, whimsical pixel-art adventure launching Free on Steam and Epic Games Store on 24 February 2027 at 3:30 PM IST." />
+  <link rel="icon" type="image/png" href="assets/ui/icons/green-sprout.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Floating Spores Canvas -->
+  <canvas id="ambient-particles" aria-hidden="true"></canvas>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-brand">
+        <img src="assets/logo/game-logo.png" alt="Sprouts and Lands Logo" class="nav-logo" />
+        <span class="nav-title">Sprouts &amp; Lands</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#companions" class="nav-link">Companions</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#environments" class="nav-link">Worlds</a></li>
+        <li><a href="#gameplay" class="nav-link">Gameplay</a></li>
+        <li><a href="#release" class="nav-link">Release</a></li>
+        <li><a href="#prebook" class="nav-cta">Pre-book Free</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 4.1 HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-backdrop-layers" aria-hidden="true">
+        <img src="assets/promo/frame-1.jpg" alt="" class="hero-bg active" data-hero-bg="0" />
+        <img src="assets/promo/frame-2.jpg" alt="" class="hero-bg" data-hero-bg="1" loading="lazy" />
+        <img src="assets/promo/frame-3.jpg" alt="" class="hero-bg" data-hero-bg="2" loading="lazy" />
+        <img src="assets/promo/frame-4.jpg" alt="" class="hero-bg" data-hero-bg="3" loading="lazy" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-badge-row">
+          <span class="pixel-badge badge-moss">Mosslight Studio</span>
+          <span class="pixel-badge badge-gold">Free to Play · Single Player</span>
+        </div>
+
+        <div class="hero-logo-wrap">
+          <img src="assets/logo/game-logo.png" alt="Sprouts and Lands Official Logo" class="hero-logo" />
+        </div>
+
+        <h1 class="hero-title">Sprouts and Lands</h1>
+        <p class="hero-tagline">Tiny sprouts hold big magic across vibrant, ever-growing lands.</p>
+        <p class="hero-intro">
+          Join five lively companions across sunlit hills, lantern-lit groves, and quiet meadows as you plant, water, and restore wonder to a hand-crafted pixel world.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#prebook" class="btn btn-primary">
+            <img src="assets/ui/icons/seed-bag.png" alt="" class="btn-icon" aria-hidden="true" />
+            Pre-book Now — Free
+          </a>
+          <a href="#about" class="btn btn-secondary">
+            <img src="assets/ui/icons/world-map.png" alt="" class="btn-icon" aria-hidden="true" />
+            Explore the Game
+          </a>
+        </div>
+
+        <div class="hero-scene-switcher" role="group" aria-label="Hero Artwork Scene Selector">
+          <button type="button" class="scene-dot active" data-scene="0">Golden Meadow</button>
+          <button type="button" class="scene-dot" data-scene="1">Giant Sprout Hills</button>
+          <button type="button" class="scene-dot" data-scene="2">Twilight Oak</button>
+          <button type="button" class="scene-dot" data-scene="3">Valley Road</button>
+        </div>
+
+        <div class="hero-release-strip" aria-label="Quick Release Overview">
+          <div class="strip-item">
+            <span class="strip-label">Release Date</span>
+            <strong class="strip-value">24 February 2027</strong>
+          </div>
+          <div class="strip-divider" aria-hidden="true"></div>
+          <div class="strip-item">
+            <span class="strip-label">Launch Time</span>
+            <strong class="strip-value">3:30 PM IST</strong>
+          </div>
+          <div class="strip-divider" aria-hidden="true"></div>
+          <div class="strip-item">
+            <span class="strip-label">Platforms</span>
+            <strong class="strip-value">Steam &amp; Epic Games Store</strong>
+          </div>
+          <div class="strip-divider" aria-hidden="true"></div>
+          <div class="strip-item">
+            <span class="strip-label">Price</span>
+            <strong class="strip-value">Free</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.2 ABOUT THE GAME -->
+    <section id="about" class="section section-parchment">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Welcome to the Meadow</span>
+          <h2 class="section-title">About Sprouts and Lands</h2>
+          <p class="section-subtitle">A cozy, whimsical pixel-art adventure crafted by Mosslight Studio.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="wood-card about-story">
+            <div class="parchment-inner">
+              <div class="story-heading-row">
+                <img src="assets/ui/icons/green-sprout.png" alt="" class="inline-pixel-icon" aria-hidden="true" />
+                <h3>Where Quiet Meadows Awaken</h3>
+              </div>
+              <p>
+                <strong>Sprouts and Lands</strong> is a cozy, whimsical pixel-art adventure where tiny sprouts hold big magic across vibrant, ever-growing lands. Join a cheerful crew of colorful companions — <strong>Lily</strong> (Pink), <strong>Bob</strong> (Light Blue), <strong>Bat</strong> (Black), <strong>Honey</strong> (Yellow), and <strong>Twinkle</strong> (Rainbow) — as they explore sunlit hills, tend glowing seedlings, befriend the forest, and bring life back to quiet meadows.
+              </p>
+              <p>
+                There are no frantic timers or harsh penalties here. Wander winding dirt trails at your own pace, water luminous buds beneath hanging tree lanterns, gather star spores by twilight, and watch barren patches blossom into thriving sanctuaries.
+              </p>
+
+              <div class="info-facts-grid">
+                <div class="fact-chip">
+                  <span class="fact-label">Developer</span>
+                  <span class="fact-val">Mosslight Studio</span>
+                </div>
+                <div class="fact-chip">
+                  <span class="fact-label">Genre</span>
+                  <span class="fact-val">Cozy Pixel-Art Adventure</span>
+                </div>
+                <div class="fact-chip">
+                  <span class="fact-label">Game Mode</span>
+                  <span class="fact-val">Single Player</span>
+                </div>
+                <div class="fact-chip">
+                  <span class="fact-label">Price</span>
+                  <span class="fact-val">Free</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-showcase">
+            <div class="wood-frame promo-viewer">
+              <div class="promo-image-wrap">
+                <img src="assets/promo/frame-2.jpg" alt="Companions discovering a giant central sprout across sunlit hills" id="about-promo-img" loading="lazy" decoding="async" />
+                <span class="promo-caption-badge" id="about-promo-badge">Scene 1 of 4 · Giant Sprout Hills</span>
+              </div>
+              <p class="promo-caption-text" id="about-promo-caption">
+                Explore rolling meadows together as tiny shoots grow into towering landmarks across the valley.
+              </p>
+              <div class="promo-thumbs" role="tablist" aria-label="Promotional Artwork Preview">
+                <button type="button" class="promo-thumb active" data-promo="0" aria-selected="true">
+                  <img src="assets/promo/frame-2.jpg" alt="Giant Sprout Hills" loading="lazy" />
+                </button>
+                <button type="button" class="promo-thumb" data-promo="1" aria-selected="false">
+                  <img src="assets/promo/frame-1.jpg" alt="Golden Hour Garden" loading="lazy" />
+                </button>
+                <button type="button" class="promo-thumb" data-promo="2" aria-selected="false">
+                  <img src="assets/promo/frame-3.jpg" alt="Starry Lantern Oak" loading="lazy" />
+                </button>
+                <button type="button" class="promo-thumb" data-promo="3" aria-selected="false">
+                  <img src="assets/promo/frame-4.jpg" alt="Windmill Valley Expedition" loading="lazy" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.3 CHARACTER SHOWCASE + MANDATORY INTERACTION -->
+    <section id="companions" class="section section-meadow">
+      <div class="container">
+        <div class="section-header light-header">
+          <span class="section-kicker kicker-light">The Crew of Five</span>
+          <h2 class="section-title">Charming Companion Showcase</h2>
+          <p class="section-subtitle">
+            Select a companion, switch poses, animate their walk cycle, or click anywhere on the meadow stage to guide them!
+          </p>
+        </div>
+
+        <!-- 5 Character Selector Cards -->
+        <div class="character-cards-grid" role="tablist" aria-label="Select Companion">
+          <button type="button" class="char-card active" data-char="lily" role="tab" aria-selected="true">
+            <div class="char-card-portrait char-bg-lily">
+              <img src="assets/characters/lily-front.png" alt="Lily — Pink Companion" class="pixel-art" />
+            </div>
+            <div class="char-card-meta">
+              <span class="char-color-tag tag-lily">Pink</span>
+              <h3 class="char-name">Lily</h3>
+              <p class="char-role">Seedling Nurturer</p>
+            </div>
+          </button>
+
+          <button type="button" class="char-card" data-char="bob" role="tab" aria-selected="false">
+            <div class="char-card-portrait char-bg-bob">
+              <img src="assets/characters/bob-front.png" alt="Bob — Light Blue Companion" class="pixel-art" />
+            </div>
+            <div class="char-card-meta">
+              <span class="char-color-tag tag-bob">Light Blue</span>
+              <h3 class="char-name">Bob</h3>
+              <p class="char-role">Stream Harvester</p>
+            </div>
+          </button>
+
+          <button type="button" class="char-card" data-char="bat" role="tab" aria-selected="false">
+            <div class="char-card-portrait char-bg-bat">
+              <img src="assets/characters/bat-front.png" alt="Bat — Black Companion" class="pixel-art" />
+            </div>
+            <div class="char-card-meta">
+              <span class="char-color-tag tag-bat">Black</span>
+              <h3 class="char-name">Bat</h3>
+              <p class="char-role">Twilight Keeper</p>
+            </div>
+          </button>
+
+          <button type="button" class="char-card" data-char="honey" role="tab" aria-selected="false">
+            <div class="char-card-portrait char-bg-honey">
+              <img src="assets/characters/honey-front.png" alt="Honey — Yellow Companion" class="pixel-art" />
+            </div>
+            <div class="char-card-meta">
+              <span class="char-color-tag tag-honey">Yellow</span>
+              <h3 class="char-name">Honey</h3>
+              <p class="char-role">Trail Gardener</p>
+            </div>
+          </button>
+
+          <button type="button" class="char-card" data-char="twinkle" role="tab" aria-selected="false">
+            <div class="char-card-portrait char-bg-twinkle">
+              <img src="assets/characters/twinkle-front.png" alt="Twinkle — Rainbow Companion" class="pixel-art" />
+            </div>
+            <div class="char-card-meta">
+              <span class="char-color-tag tag-twinkle">Rainbow</span>
+              <h3 class="char-name">Twinkle</h3>
+              <p class="char-role">Lantern Guide</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Interactive Meadow Stage + Character Details -->
+        <div class="companion-stage-layout">
+          <div class="wood-frame stage-panel">
+            <div class="stage-topbar">
+              <div class="stage-status">
+                <span class="pixel-dot"></span>
+                <span id="stage-status-text">Interactive Meadow · Click anywhere on the grass to walk!</span>
+              </div>
+              <button type="button" class="mini-wood-btn" id="toggle-stage-time">
+                <img src="assets/ui/icons/lantern.png" alt="" class="mini-btn-icon" aria-hidden="true" />
+                <span id="stage-time-label">Switch to Twilight</span>
+              </button>
+            </div>
+
+            <div class="meadow-playground day-mode" id="meadow-playground" tabindex="0" aria-label="Interactive Companion Meadow Stage. Click anywhere to move companion.">
+              <div class="meadow-backdrop" id="meadow-backdrop"></div>
+              <div class="meadow-ground-scrim"></div>
+
+              <!-- Sprout particles container -->
+              <div id="stage-fx-layer" aria-hidden="true"></div>
+
+              <!-- Interactive Sprite Actor -->
+              <div class="companion-actor" id="companion-actor" style="left: 50%;" title="Click to greet!">
+                <div class="speech-bubble" id="companion-speech" aria-live="polite">Ready to tend some sprouts!</div>
+                <img src="assets/characters/lily-front.png" alt="Active companion sprite" id="stage-sprite-img" class="pixel-art actor-sprite" />
+                <div class="actor-shadow"></div>
+              </div>
+            </div>
+
+            <div class="stage-controls">
+              <div class="control-group" role="group" aria-label="Pose Controls">
+                <span class="control-label">Pose:</span>
+                <button type="button" class="pose-btn active" data-pose="front">Front</button>
+                <button type="button" class="pose-btn" data-pose="side">Side</button>
+                <button type="button" class="pose-btn" data-pose="walk">Walking</button>
+              </div>
+
+              <div class="control-group" role="group" aria-label="Companion Actions">
+                <button type="button" class="action-pill btn-walk-toggle" id="btn-auto-walk" aria-pressed="false">
+                  <span id="auto-walk-label">Start Patrol Walk</span>
+                </button>
+                <button type="button" class="action-pill" id="btn-water-sprout">
+                  <img src="assets/ui/icons/watering-can.png" alt="" aria-hidden="true" />
+                  Water Sprouts
+                </button>
+                <button type="button" class="action-pill" id="btn-cheer">
+                  <img src="assets/ui/icons/star.png" alt="" aria-hidden="true" />
+                  Cheer!
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="wood-card companion-bio-panel" aria-live="polite">
+            <div class="parchment-inner">
+              <div class="bio-header">
+                <span class="char-color-tag tag-lily" id="bio-color-tag">Pink Companion</span>
+                <h3 id="bio-name" class="bio-title">Lily</h3>
+                <p id="bio-subtitle" class="bio-subtitle">The Gentle Seedling Nurturer</p>
+              </div>
+
+              <p id="bio-description" class="bio-description">
+                With her pastel pink coat, hot-pink collar, and golden bell, Lily has a special touch for waking sleepy seedlings. Wherever she carries her watering can, tender green shoots unfurl toward the morning sun.
+              </p>
+
+              <div class="bio-stats">
+                <div class="bio-stat-row">
+                  <span class="stat-name">Favorite Tool</span>
+                  <span class="stat-val" id="bio-tool">Silver Watering Can</span>
+                </div>
+                <div class="bio-stat-row">
+                  <span class="stat-name">Signature Sprout</span>
+                  <span class="stat-val" id="bio-sprout">Blossom Dew Shoot</span>
+                </div>
+                <div class="bio-stat-row">
+                  <span class="stat-name">Favorite Hour</span>
+                  <span class="stat-val" id="bio-hour">Golden Hour Morning</span>
+                </div>
+              </div>
+
+              <div class="sheet-preview-box">
+                <div class="sheet-preview-header">
+                  <span>3-Pose Official Sprite Sheet</span>
+                  <span class="sheet-poses-note">Front · Side · Walk</span>
+                </div>
+                <img src="assets/characters/lily-sheet.png" alt="Lily 3-pose sprite sheet" id="bio-sheet-img" class="pixel-art sheet-preview-img" loading="lazy" />
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.4 GAME FEATURES -->
+    <section id="features" class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Core Adventure Pillars</span>
+          <h2 class="section-title">Key Game Features</h2>
+          <p class="section-subtitle">Everything that makes Sprouts and Lands a peaceful world worth returning to.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card wood-card">
+            <div class="feature-art">
+              <img src="assets/promo/frame-2.jpg" alt="Whimsical pixel landscape with giant sprout and hills" loading="lazy" decoding="async" />
+              <div class="feature-icon-badge">
+                <img src="assets/ui/icons/world-map.png" alt="" class="pixel-art" aria-hidden="true" />
+              </div>
+            </div>
+            <div class="parchment-inner feature-body">
+              <h3>Whimsical Pixel World</h3>
+              <p>
+                Wander through hand-crafted pixel landscapes filled with rolling hills, winding paths, leafy trees, mushrooms and beautiful natural lighting, from bright mornings to starry twilights.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card wood-card">
+            <div class="feature-art">
+              <img src="assets/promo/frame-4.jpg" alt="All five companions marching along a sunlit valley road" loading="lazy" decoding="async" />
+              <div class="feature-icon-badge">
+                <img src="assets/ui/icons/backpack.png" alt="" class="pixel-art" aria-hidden="true" />
+              </div>
+            </div>
+            <div class="parchment-inner feature-body">
+              <h3>Charming Companion Cast</h3>
+              <p>
+                Meet five distinct characters — Pink (Lily), Light Blue (Bob), Black (Bat), Yellow (Honey), and Rainbow (Twinkle) — each bringing their own lively charm to every outing and discovery.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card wood-card">
+            <div class="feature-art">
+              <img src="assets/promo/frame-1.jpg" alt="Companions gardening, watering, and digging glowing sprouts" loading="lazy" decoding="async" />
+              <div class="feature-icon-badge">
+                <img src="assets/ui/icons/watering-can.png" alt="" class="pixel-art" aria-hidden="true" />
+              </div>
+            </div>
+            <div class="parchment-inner feature-body">
+              <h3>Grow &amp; Nurture</h3>
+              <p>
+                Plant, water and care for sprouting flora as tiny shoots blossom into lush groves, Sun Sprouts, Moon Blooms, and lively scenery across your expanding sanctuary.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card wood-card">
+            <div class="feature-art">
+              <img src="assets/promo/frame-3.jpg" alt="Starry twilight gathering beneath a lantern oak tree" loading="lazy" decoding="async" />
+              <div class="feature-icon-badge">
+                <img src="assets/ui/icons/lantern.png" alt="" class="pixel-art" aria-hidden="true" />
+              </div>
+            </div>
+            <div class="parchment-inner feature-body">
+              <h3>Relaxed Exploration</h3>
+              <p>
+                Explore peaceful valleys, streams and open trails at your own pace, discovering the little wonders, glowing spores, and quiet resting spots hidden throughout the world.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Cozy Toolkit & UI Showcase Ribbon -->
+        <div class="toolkit-banner wood-frame">
+          <div class="toolkit-header">
+            <div>
+              <h3>Hand-Crafted Tools, Seeds &amp; Treasures</h3>
+              <p>Hover any item from the official game pack to inspect its field guide note.</p>
+            </div>
+            <button type="button" class="mini-wood-btn" id="open-ui-sheet-btn">View Official UI Kit</button>
+          </div>
+          <div class="toolkit-icons-row" id="toolkit-icons-row">
+            <button type="button" class="toolkit-item" data-item-title="Watering Can" data-item-desc="Keep tender shoots hydrated so Green, Sun, and Moon sprouts thrive.">
+              <img src="assets/ui/icons/watering-can.png" alt="Watering Can" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Garden Trowel" data-item-desc="Prepare soft terraced soil plots for new botanical discoveries.">
+              <img src="assets/ui/icons/trowel.png" alt="Garden Trowel" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Seed Pouch" data-item-desc="Holds heirloom valley seeds collected along meadow trails.">
+              <img src="assets/ui/icons/seed-bag.png" alt="Seed Pouch" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Sun Sprout Seed" data-item-desc="Rare golden seed that radiates gentle warmth as it matures.">
+              <img src="assets/ui/icons/sun-seed.png" alt="Sun Sprout Seed" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Moon Bloom Bulb" data-item-desc="Epic nocturnal bulb nurtured beneath crescent-moon skies.">
+              <img src="assets/ui/icons/moon-bulb.png" alt="Moon Bloom Bulb" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Rainbow Sprout" data-item-desc="A rare prism shoot symbolizing harmony among all five companions.">
+              <img src="assets/ui/icons/rainbow-sprout.png" alt="Rainbow Sprout" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Star Spores" data-item-desc="Luminous twilight spores gathered during community grove events.">
+              <img src="assets/ui/icons/star-spores.png" alt="Star Spores" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Meadow Coin" data-item-desc="Earned by completing harvests and used to decorate new land plots.">
+              <img src="assets/ui/icons/coin.png" alt="Meadow Coin" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Explorer Backpack" data-item-desc="Carry tools, logs, lanterns, and botanical sketches wherever you wander.">
+              <img src="assets/ui/icons/backpack.png" alt="Explorer Backpack" class="pixel-art" />
+            </button>
+            <button type="button" class="toolkit-item" data-item-title="Warm Lantern" data-item-desc="Guides late-evening walks through bioluminescent groves.">
+              <img src="assets/ui/icons/lantern.png" alt="Warm Lantern" class="pixel-art" />
+            </button>
+          </div>
+          <p class="toolkit-tooltip" id="toolkit-tooltip" aria-live="polite">
+            <strong>Watering Can:</strong> Keep tender shoots hydrated so Green, Sun, and Moon sprouts thrive.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 ENVIRONMENTS -->
+    <section id="environments" class="section section-twilight">
+      <div class="container">
+        <div class="section-header light-header">
+          <span class="section-kicker kicker-light">Four Hand-Crafted Biomes</span>
+          <h2 class="section-title">Explore the Lands</h2>
+          <p class="section-subtitle">From golden sunlit farmlands to lantern-lit twilight shores, each biome tells its own quiet story.</p>
+        </div>
+
+        <div class="env-tabs" role="tablist" aria-label="Environment Biomes">
+          <button type="button" class="env-tab active" data-env="0" role="tab" aria-selected="true">
+            <span class="env-num">01</span>
+            <span>Sunlit Meadow</span>
+          </button>
+          <button type="button" class="env-tab" data-env="1" role="tab" aria-selected="false">
+            <span class="env-num">02</span>
+            <span>Moonlit Clearing</span>
+          </button>
+          <button type="button" class="env-tab" data-env="2" role="tab" aria-selected="false">
+            <span class="env-num">03</span>
+            <span>Harvest Valley</span>
+          </button>
+          <button type="button" class="env-tab" data-env="3" role="tab" aria-selected="false">
+            <span class="env-num">04</span>
+            <span>Lakeside Haven</span>
+          </button>
+        </div>
+
+        <div class="env-showcase-card wood-frame">
+          <div class="env-media">
+            <img src="assets/environments/env-1.jpg" alt="Sunlit Terraced Meadow environment" id="env-main-img" decoding="async" />
+            <button type="button" class="env-zoom-btn" id="env-zoom-btn" aria-label="Expand environment artwork">
+              Expand View
+            </button>
+          </div>
+          <div class="env-details parchment-inner">
+            <div class="env-meta-row">
+              <span class="pixel-badge badge-moss" id="env-mood-badge">Daytime · Breeze &amp; Brook</span>
+              <span class="env-index-label" id="env-index-label">Environment 01 / 04</span>
+            </div>
+            <h3 id="env-title">Sunlit Terraced Meadow</h3>
+            <p id="env-desc">
+              Terraced wildflower slopes, stone retaining walls, and a cool hillside stream wind past an ancient lantern-hung tree. Wheelbarrows and wooden fences mark your very first garden clearing.
+            </p>
+            <div class="env-highlights" id="env-highlights">
+              <span>Winding Dirt Trails</span>
+              <span>Lantern Tree</span>
+              <span>Wild Mushrooms</span>
+              <span>Clear Mountain Brook</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick 4-biome overview strip -->
+        <div class="env-mini-grid">
+          <button type="button" class="env-mini-card active" data-env="0">
+            <img src="assets/environments/env-1.jpg" alt="Sunlit Terraced Meadow" loading="lazy" />
+            <span>01 · Sunlit Meadow</span>
+          </button>
+          <button type="button" class="env-mini-card" data-env="1">
+            <img src="assets/environments/env-2.jpg" alt="Moonlit Enchanted Clearing" loading="lazy" />
+            <span>02 · Moonlit Clearing</span>
+          </button>
+          <button type="button" class="env-mini-card" data-env="2">
+            <img src="assets/environments/env-3.jpg" alt="Golden Harvest Valley" loading="lazy" />
+            <span>03 · Harvest Valley</span>
+          </button>
+          <button type="button" class="env-mini-card" data-env="3">
+            <img src="assets/environments/env-4.jpg" alt="Twilight Lakeside Haven" loading="lazy" />
+            <span>04 · Lakeside Haven</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.6 GAMEPLAY GALLERY -->
+    <section id="gameplay" class="section section-parchment">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">In-Game Moments</span>
+          <h2 class="section-title">Gameplay Gallery</h2>
+          <p class="section-subtitle">Click any gameplay frame to inspect quests, seed selection, twilight events, and land building in the interactive lightbox.</p>
+        </div>
+
+        <div class="gameplay-grid">
+          <article class="gameplay-card wood-card" data-gallery-index="0" tabindex="0" role="button" aria-label="Open Gameplay Screenshot 1: Sprout Quests and Watering">
+            <div class="phone-bezel">
+              <img src="assets/gameplay/gameplay-1.jpg" alt="Gameplay 1: Lily and Bob watering raised beds with Tap to Water prompt" loading="lazy" decoding="async" />
+              <span class="zoom-hint">Click to Inspect</span>
+            </div>
+            <div class="parchment-inner gameplay-card-body">
+              <span class="gameplay-tag">Lv. 4 · Lily</span>
+              <h3>Tend &amp; Water Seedlings</h3>
+              <p>Complete cozy quests like <em>Sprout 3 Seedlings</em> using intuitive touch controls, hotbar tools, and energy management.</p>
+            </div>
+          </article>
+
+          <article class="gameplay-card wood-card" data-gallery-index="1" tabindex="0" role="button" aria-label="Open Gameplay Screenshot 2: Seed Select Modal">
+            <div class="phone-bezel">
+              <img src="assets/gameplay/gameplay-2.jpg" alt="Gameplay 2: Honey hoeing soil with Seed Select modal showing Green Sprout, Sun Sprout, and Moon Bloom" loading="lazy" decoding="async" />
+              <span class="zoom-hint">Click to Inspect</span>
+            </div>
+            <div class="parchment-inner gameplay-card-body">
+              <span class="gameplay-tag">Lv. 6 · Honey</span>
+              <h3>Choose Rare Seeds</h3>
+              <p>Pick between Common <strong>Green Sprouts</strong>, Rare <strong>Sun Sprouts</strong>, and Epic <strong>Moon Blooms</strong> while companions nap nearby.</p>
+            </div>
+          </article>
+
+          <article class="gameplay-card wood-card" data-gallery-index="2" tabindex="0" role="button" aria-label="Open Gameplay Screenshot 3: Twilight Gathering Event">
+            <div class="phone-bezel">
+              <img src="assets/gameplay/gameplay-3.jpg" alt="Gameplay 3: Twinkle and Bat harvesting glowing cyan spores during Twilight Gathering Event" loading="lazy" decoding="async" />
+              <span class="zoom-hint">Click to Inspect</span>
+            </div>
+            <div class="parchment-inner gameplay-card-body">
+              <span class="gameplay-tag">Lv. 8 · Twinkle</span>
+              <h3>Twilight Gathering Events</h3>
+              <p>Team up with fellow companions after dusk to harvest giant luminous blooms, collect Star Spores, and fill community goals.</p>
+            </div>
+          </article>
+
+          <article class="gameplay-card wood-card" data-gallery-index="3" tabindex="0" role="button" aria-label="Open Gameplay Screenshot 4: Build and Decorate">
+            <div class="phone-bezel">
+              <img src="assets/gameplay/gameplay-4.jpg" alt="Gameplay 4: Bob placing Sprout Nursery greenhouse in Construction and Decorate mode" loading="lazy" decoding="async" />
+              <span class="zoom-hint">Click to Inspect</span>
+            </div>
+            <div class="parchment-inner gameplay-card-body">
+              <span class="gameplay-tag">Lv. 10 · Bob</span>
+              <h3>Build &amp; Decorate Lands</h3>
+              <p>Unlock new plots and place <strong>Sprout Nurseries</strong>, stone paths, garden wells, and wooden benches across your homestead.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.7 PRE-BOOKING SYSTEM -->
+    <section id="prebook" class="section section-meadow">
+      <div class="container">
+        <div class="section-header light-header">
+          <span class="section-kicker kicker-light">Reserve Your Free Launch Copy</span>
+          <h2 class="section-title">Pre-book Sprouts and Lands</h2>
+          <p class="section-subtitle">
+            Sprouts and Lands is <strong>100% Free</strong>. Register your interest to receive a simulated launch pass saved right in your browser, or retrieve an existing booking ID anytime.
+          </p>
+        </div>
+
+        <div class="prebook-grid">
+          <!-- Left: Pre-book Form / Confirmation -->
+          <div class="wood-card prebook-panel">
+            <div class="parchment-inner">
+              <div class="panel-heading-row">
+                <img src="assets/ui/icons/seed-bag.png" alt="" class="inline-pixel-icon" aria-hidden="true" />
+                <div>
+                  <h3>New Free Pre-booking</h3>
+                  <p class="panel-note">No payment required · Free on Steam &amp; Epic Games Store</p>
+                </div>
+              </div>
+
+              <form id="prebook-form" novalidate>
+                <div class="form-group">
+                  <label for="booking-name">Full Name <span class="req">*</span></label>
+                  <input type="text" id="booking-name" name="fullName" placeholder="e.g. Lily Meadow" autocomplete="name" required />
+                  <span class="field-error" id="err-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-email">Email Address <span class="req">*</span></label>
+                  <input type="email" id="booking-email" name="email" placeholder="e.g. explorer@mosslight.studio" autocomplete="email" required />
+                  <span class="field-error" id="err-email" role="alert"></span>
+                </div>
+
+                <fieldset class="form-group platform-fieldset">
+                  <legend>Preferred Platform <span class="req">*</span></legend>
+                  <div class="platform-options">
+                    <label class="platform-option">
+                      <input type="radio" name="platform" value="Steam" />
+                      <span class="platform-card">
+                        <strong>Steam</strong>
+                        <small>PC · Free Edition</small>
+                      </span>
+                    </label>
+                    <label class="platform-option">
+                      <input type="radio" name="platform" value="Epic Games Store" />
+                      <span class="platform-card">
+                        <strong>Epic Games Store</strong>
+                        <small>PC · Free Edition</small>
+                      </span>
+                    </label>
+                  </div>
+                  <span class="field-error" id="err-platform" role="alert"></span>
+                </fieldset>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                  Confirm Free Pre-booking
+                </button>
+              </form>
+
+              <!-- Confirmation Screen (hidden until booked) -->
+              <div id="booking-confirmation" class="booking-confirmation hidden" aria-live="polite">
+                <div class="confirm-banner">
+                  <img src="assets/ui/icons/rainbow-sprout.png" alt="" class="pixel-art confirm-icon" aria-hidden="true" />
+                  <div>
+                    <span class="confirm-status">Pre-booking Confirmed!</span>
+                    <h4>Your Sprout Pass is Reserved</h4>
+                  </div>
+                </div>
+
+                <div class="booking-id-box">
+                  <span class="id-label">Your Unique Booking ID</span>
+                  <div class="id-copy-row">
+                    <code id="confirm-booking-id">SPL-2027-000000</code>
+                    <button type="button" class="mini-wood-btn" id="copy-booking-id">Copy ID</button>
+                  </div>
+                  <small class="copy-feedback" id="copy-feedback"></small>
+                </div>
+
+                <dl class="booking-summary-list" id="confirm-summary"></dl>
+
+                <p class="storage-notice">
+                  Saved to this browser's local storage. Use your Booking ID in the lookup panel anytime — even after closing and reopening this page.
+                </p>
+
+                <button type="button" class="btn btn-secondary btn-full" id="book-another-btn">
+                  Make Another Pre-booking
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Retrieve Existing Booking -->
+          <div class="wood-card lookup-panel">
+            <div class="parchment-inner">
+              <div class="panel-heading-row">
+                <img src="assets/ui/icons/world-map.png" alt="" class="inline-pixel-icon" aria-hidden="true" />
+                <div>
+                  <h3>Retrieve Existing Booking</h3>
+                  <p class="panel-note">Enter your Booking ID to view your saved reservation</p>
+                </div>
+              </div>
+
+              <form id="lookup-form" novalidate>
+                <div class="form-group">
+                  <label for="lookup-id-input">Booking / Reference ID</label>
+                  <div class="lookup-input-row">
+                    <input type="text" id="lookup-id-input" placeholder="e.g. SPL-2027-XXXXXX" autocomplete="off" />
+                    <button type="submit" class="btn btn-primary lookup-submit">Find</button>
+                  </div>
+                  <span class="field-error" id="err-lookup" role="alert"></span>
+                </div>
+              </form>
+
+              <div id="lookup-result" class="lookup-result" aria-live="polite">
+                <div class="lookup-empty">
+                  <img src="assets/ui/icons/lantern.png" alt="" class="pixel-art" aria-hidden="true" />
+                  <p>No booking looked up yet. Enter your reference ID above to inspect your reserved free copy.</p>
+                </div>
+              </div>
+
+              <div id="saved-bookings-tray" class="saved-bookings-tray hidden">
+                <div class="tray-header">
+                  <span>Saved in this browser:</span>
+                  <button type="button" class="text-link-btn" id="clear-bookings-btn">Clear Local Records</button>
+                </div>
+                <div class="saved-id-chips" id="saved-id-chips"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.8 RELEASE INFORMATION & CTA -->
+    <section id="release" class="section section-cream">
+      <div class="container">
+        <div class="release-almanac wood-frame">
+          <div class="parchment-inner release-inner">
+            <div class="release-top">
+              <span class="section-kicker">Mark Your Calendar</span>
+              <h2 class="section-title">Official Release Information</h2>
+              <p class="section-subtitle">
+                Sprouts and Lands launches worldwide as a <strong>Free Single-Player</strong> adventure by <strong>Mosslight Studio</strong>.
+              </p>
+            </div>
+
+            <div class="release-countdown" aria-label="Countdown to Release">
+              <div class="cd-box">
+                <span class="cd-num" id="cd-days">--</span>
+                <span class="cd-unit">Days</span>
+              </div>
+              <div class="cd-box">
+                <span class="cd-num" id="cd-hours">--</span>
+                <span class="cd-unit">Hours</span>
+              </div>
+              <div class="cd-box">
+                <span class="cd-num" id="cd-mins">--</span>
+                <span class="cd-unit">Minutes</span>
+              </div>
+              <div class="cd-box">
+                <span class="cd-num" id="cd-secs">--</span>
+                <span class="cd-unit">Seconds</span>
+              </div>
+            </div>
+
+            <div class="release-details-grid">
+              <div class="release-stat-card">
+                <img src="assets/ui/icons/sun-seed.png" alt="" class="pixel-art" aria-hidden="true" />
+                <span class="rel-label">Release Date</span>
+                <strong class="rel-value">24 February 2027</strong>
+              </div>
+              <div class="release-stat-card">
+                <img src="assets/ui/icons/lantern.png" alt="" class="pixel-art" aria-hidden="true" />
+                <span class="rel-label">Release Time</span>
+                <strong class="rel-value">3:30 PM IST</strong>
+              </div>
+              <div class="release-stat-card">
+                <img src="assets/ui/icons/backpack.png" alt="" class="pixel-art" aria-hidden="true" />
+                <span class="rel-label">Platforms</span>
+                <strong class="rel-value">Steam &amp; Epic Games Store</strong>
+              </div>
+              <div class="release-stat-card">
+                <img src="assets/ui/icons/coin.png" alt="" class="pixel-art" aria-hidden="true" />
+                <span class="rel-label">Price</span>
+                <strong class="rel-value">Free</strong>
+              </div>
+            </div>
+
+            <div class="release-cta-row">
+              <a href="#prebook" class="btn btn-primary">
+                <img src="assets/ui/icons/green-sprout.png" alt="" class="btn-icon" aria-hidden="true" />
+                Pre-book Free Copy
+              </a>
+              <a href="#companions" class="btn btn-secondary">
+                <img src="assets/ui/icons/rainbow-sprout.png" alt="" class="btn-icon" aria-hidden="true" />
+                Play With Companions
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4.9 FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#hero" class="footer-logo-link">
+          <img src="assets/logo/game-logo.png" alt="Sprouts and Lands" class="footer-logo" loading="lazy" />
+          <div>
+            <strong class="footer-game-name">Sprouts and Lands</strong>
+            <span class="footer-studio">by Mosslight Studio</span>
+          </div>
+        </a>
+        <p class="footer-blurb">
+          A cozy, whimsical pixel-art adventure where tiny sprouts hold big magic. Single Player · Free · Coming 24 February 2027 at 3:30 PM IST.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About the Game</a></li>
+          <li><a href="#companions">Companion Cast</a></li>
+          <li><a href="#features">Key Features</a></li>
+          <li><a href="#environments">Environments</a></li>
+          <li><a href="#gameplay">Gameplay Gallery</a></li>
+          <li><a href="#prebook">Pre-book Free</a></li>
+          <li><a href="#release">Release Info</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info-col">
+        <h4>Official Info</h4>
+        <ul class="footer-meta-list">
+          <li><strong>Release:</strong> 24 Feb 2027 · 3:30 PM IST</li>
+          <li><strong>Platforms:</strong> Steam &amp; Epic Games Store</li>
+          <li><strong>Price:</strong> Free (Single Player)</li>
+          <li><strong>Genre:</strong> Cozy Pixel-Art Adventure</li>
+        </ul>
+
+        <h4 class="social-heading">Community &amp; Storefronts</h4>
+        <div class="social-links">
+          <button type="button" class="social-pill" data-social="Steam Store Page">Steam</button>
+          <button type="button" class="social-pill" data-social="Epic Games Store Page">Epic Games</button>
+          <button type="button" class="social-pill" data-social="Mosslight Discord Grove">Discord</button>
+          <button type="button" class="social-pill" data-social="Mosslight YouTube">YouTube</button>
+          <button type="button" class="social-pill" data-social="Mosslight X / Updates">X</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Mosslight Studio. All rights reserved. Fictional indie game promotional showcase for <em>Sprouts and Lands</em>.</p>
+        <a href="#top" class="back-to-top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (Gameplay, Environments & Official UI Sheet) -->
+  <div id="lightbox-modal" class="lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog wood-frame">
+      <div class="lightbox-header">
+        <div>
+          <span class="lightbox-kicker" id="lightbox-kicker">Gameplay Gallery</span>
+          <h3 id="lightbox-title">Screenshot Preview</h3>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <img src="" alt="" id="lightbox-img" />
+        <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next image">&#8250;</button>
+      </div>
+      <div class="lightbox-footer parchment-inner">
+        <p id="lightbox-caption"></p>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 4</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
